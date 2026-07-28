@@ -5,18 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>index of /marché</title>
 <style>
-  /* CSS minimal volontaire : uniquement fond + largeur de lecture.
-     Tout le reste = rendu natif du navigateur (Times New Roman, liens bleus). */
-  body { background:#d9d4c8; color:#000; margin:24px; max-width:760px; }
+  /* CSS minimal volontaire : fond, largeur de lecture, centrage et
+     un peu de respiration. Aucun effet, on reste sur du rendu natif. */
+  body {
+    background:#d9d4c8; color:#000;
+    max-width:640px;
+    margin:48px auto;      /* centré horizontalement + marge haute/basse */
+    padding:0 24px;
+    line-height:1.65;      /* lignes un peu plus aérées */
+  }
+  h1 { margin-bottom:4px; }
+  hr { margin:28px 0; border:none; border-top:1px solid #000; }
+  /* Articles du catalogue : espacés les uns des autres. */
+  #catalog { padding-left:22px; }
+  #catalog li { margin-bottom:18px; }
+  /* Le bloc de vue (détail / panier / commande) respire du reste. */
+  #view { margin-top:8px; }
+  #view h2 { margin-bottom:6px; }
+  #view p { margin:12px 0; }
+  #view ul { margin:12px 0; }
+  #view li { margin-bottom:10px; }
   /* Images d'objets : bornées pour ne pas exploser la mise en page,
      rendu brut (pas d'ombre ni d'arrondi) pour rester dans le ton. */
-  img.obj { display:block; max-width:260px; max-height:260px; width:auto; height:auto; margin:8px 0; border:1px solid #000; }
-  img.obj.small { max-width:80px; max-height:80px; margin:4px 0; }
+  img.obj { display:block; max-width:260px; max-height:260px; width:auto; height:auto; margin:12px 0; border:1px solid #000; }
+  img.obj.small { max-width:80px; max-height:80px; margin:6px 0; }
 </style>
 </head>
 <body>
 
-<h1>marché</h1>
+<h1>Marché</h1>
 <p>Dernière mise à jour&nbsp;: 04/11/1998. Cette page n'est pas censée être indexée.</p>
 <p>Vous êtes le visiteur n°&nbsp;<span id="visitorCount">000000</span>. Nous savons que vous êtes déjà venu.</p>
 <hr>
